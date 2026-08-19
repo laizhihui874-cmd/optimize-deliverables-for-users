@@ -1,0 +1,4 @@
+interface:
+  display_name: "普通人视角交付优化"
+  short_description: "从普通用户视角重构报告、Excel、PPT与工具说明，使结论清楚、证据可查、使用不易出错"
+  default_prompt: "使用 $optimize-deliverables-for-users 审查并优化这份交付物，使普通用户能够独立理解、核验和使用。"
